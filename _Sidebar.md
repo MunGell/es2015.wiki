@@ -4,7 +4,7 @@
 - [Variables `let` and `const`](Variables-let-and-const)
 - [Default parameters](Default-Parameters)
 - [Property shorthand](Property-Shorthand)
-- [Restructuring Assignment](Destructuring-Assignment)
+- [Destructuring Assignment](Destructuring-Assignment)
 - [Classes](Classes)
 - [Arrow functions](Arrow-Functions)
 - [Template strings](Template-Strings)
